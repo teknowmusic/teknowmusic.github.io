@@ -3,14 +3,14 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Tek Knowledge — Artist · Producer · Sound Engineer</title>
-<meta name="description" content="Tek Knowledge (@teknowmusic) — rapper, producer, and sound engineer based in New York. Music, video, and live audio. Booking open.">
+<title>Tek Knowledge — Rapper · Producer · Comedy</title>
+<meta name="description" content="Tek Knowledge (@teknowmusic) — rapper, producer, and comedian based in New York. Music, comedy, and video. Booking open.">
 <link rel="canonical" href="https://teknowmusic.github.io/">
 
 <!-- Open Graph -->
 <meta property="og:type" content="website">
-<meta property="og:title" content="Tek Knowledge — Artist · Producer · Sound Engineer">
-<meta property="og:description" content="Rapper, producer, and sound engineer based in New York. Music, video, and live audio.">
+<meta property="og:title" content="Tek Knowledge — Rapper · Producer · Comedy">
+<meta property="og:description" content="Rapper, producer, and comedian based in New York. Music, comedy, and video.">
 <meta property="og:url" content="https://teknowmusic.github.io/">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:site" content="@teknowmusic">
@@ -176,6 +176,20 @@ section + section{border-top:1px solid var(--line)}
 .feature h3{font-size:1.8rem;font-weight:700;margin-bottom:12px}
 .feature p{color:var(--muted);margin:0 0 24px;font-size:1rem}
 .feature .btn{align-self:flex-start}
+.vid{
+  position:relative;width:100%;aspect-ratio:16/9;margin-bottom:26px;
+  border:1px solid var(--line);border-radius:var(--r);overflow:hidden;
+  background:#000;
+}
+.vid iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.vid-cap{
+  display:flex;flex-wrap:wrap;gap:10px;align-items:baseline;
+  margin:-10px 0 40px;font-size:.9rem;color:var(--muted);
+}
+.vid-cap b{
+  font-family:"JetBrains Mono",monospace;font-size:11px;letter-spacing:.18em;
+  text-transform:uppercase;color:var(--accent);font-weight:600;
+}
 
 /* ---------- ABOUT ---------- */
 .about-grid{display:grid;grid-template-columns:1fr 1fr;gap:56px}
@@ -265,12 +279,12 @@ footer a:hover{color:var(--accent)}
 <!-- ================= HERO ================= -->
 <section class="hero" id="top">
   <div class="wrap">
-    <p class="eyebrow">New York · Artist · Producer · Engineer</p>
+    <p class="eyebrow">New York · Music · Comedy · Video</p>
     <h1>Tek<span class="l2">Knowledge</span></h1>
     <p class="lede">
-      Rapper, producer, and sound engineer. I write it, I record it, I mix it, and
-      I run the room it plays in. <strong>Music, video, and live audio</strong> —
-      one operator, whole pipeline.
+      Rapper, producer, and comedian. I write the records, build the beats, and
+      get in front of the camera. <strong>Music, comedy, and video</strong> —
+      Miami-raised, New York-sharpened.
     </p>
     <div class="cta">
       <a class="btn btn-primary" href="#listen">
@@ -283,8 +297,8 @@ footer a:hover{color:var(--accent)}
     <div class="stats">
       <div class="stat"><b>1,500+</b><span>SoundCloud followers</span></div>
       <div class="stat"><b>19</b><span>Tracks released</span></div>
-      <div class="stat"><b>Atmos</b><span>Immersive mix capable</span></div>
-      <div class="stat"><b>A2 / SM</b><span>Live event audio</span></div>
+      <div class="stat"><b>WoB</b><span>The War on Bullshit</span></div>
+      <div class="stat"><b>MIA &rarr; NYC</b><span>Born / based</span></div>
     </div>
   </div>
   <canvas id="viz" aria-hidden="true"></canvas>
@@ -295,25 +309,25 @@ footer a:hover{color:var(--accent)}
   <div class="wrap">
     <div class="sec-head reveal">
       <p class="eyebrow">What I do</p>
-      <h2>Three lanes, one skill set.</h2>
-      <p>Most people in this business do one of these. Doing all three is the point — it means nothing gets lost handing a project between rooms.</p>
+      <h2>Three lanes, one voice.</h2>
+      <p>The records, the jokes, and the room they get made in. Different outputs, same person behind all of them.</p>
     </div>
 
     <div class="grid-3">
       <div class="card reveal">
         <div class="num">01</div>
-        <h3>Artist</h3>
-        <p>Original records under Tek Knowledge — written, performed, and self-produced. Plus commentary and video work that lives outside the music.</p>
+        <h3>Music</h3>
+        <p>Rapping, writing, production and arrangement. Original records under Tek Knowledge — my pen, my beats, my voice on them.</p>
       </div>
       <div class="card reveal">
         <div class="num">02</div>
-        <h3>Studio &amp; Mix</h3>
-        <p>Tracking, vocal production, mixing and mastering — including full Dolby Atmos immersive workflows. Artist development for people who want a real record, not a demo.</p>
+        <h3>Comedy &amp; Video</h3>
+        <p>The War on Bullshit, direct-to-camera bits, unboxings, gaming and whatever else is funny that week. Written and shot by me, on TeknowTV.</p>
       </div>
       <div class="card reveal">
         <div class="num">03</div>
-        <h3>Live Audio</h3>
-        <p>A1 and A2, stage management, and AV for corporate and live music events across New York. Show-day reliability: the gear works, the cues land, nobody hears you working.</p>
+        <h3>The Rooms</h3>
+        <p>Recording out of City Lights in Farmingdale and Tha Carter Studios in Newark, plus my own room, Dope Vocals. Real rooms, real records — not laptop demos.</p>
       </div>
     </div>
   </div>
@@ -347,6 +361,20 @@ footer a:hover{color:var(--accent)}
       <p>Video is the front door. The music is behind it.</p>
     </div>
 
+    <div class="vid reveal">
+      <iframe
+        src="https://www.youtube-nocookie.com/embed/MUwqgoIdRKE"
+        title="Miami Dolphins &amp; a Reluctant Fan - A Tribute to Our Epic Suck"
+        loading="lazy"
+        allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+        referrerpolicy="strict-origin-when-cross-origin"
+        allowfullscreen></iframe>
+    </div>
+    <p class="vid-cap reveal">
+      <b>Featured</b>
+      <span>Miami Dolphins &amp; a Reluctant Fan — A Tribute to Our Epic Suck</span>
+    </p>
+
     <div class="split">
       <div class="feature reveal">
         <div class="tag">Series</div>
@@ -372,28 +400,31 @@ footer a:hover{color:var(--accent)}
         <p class="eyebrow">About</p>
         <h2 style="font-size:clamp(2rem,4.6vw,3rem);margin-bottom:24px">Miami-born.<br>New York-built.</h2>
         <p>
-          I came up making records and ended up running the whole chain — writing, producing,
-          engineering, and working live rooms across New York. <strong>Tek Knowledge</strong> is the
-          artist name; the engineering is what pays for the honesty.
+          Miami raised me, New York sharpened me. <strong>Tek Knowledge</strong> is the
+          entertainer — the records, the jokes, the camera. I write the verses, build the beats,
+          and say the thing everyone in the room is already thinking.
         </p>
         <p>
-          I also build <strong>First Floor Productions</strong>, and work artist development out of
-          City Lights Recording Studio in New Jersey — lyric writing, production, management,
-          and content direction for artists who are serious about it.
+          The music and the comedy are the same instinct pointed at different targets. One turns
+          into a record, the other turns into <strong>The War on Bullshit</strong> — a series about
+          the music business and everything else that deserves to be laughed at.
         </p>
         <p>
-          I don't do pay-to-play. I don't take upfront producer fees to sit on someone's dream.
+          I don't do pay-to-play, and I don't take upfront producer fees to sit on someone's dream.
           If we work together, we're building something that ships.
+          <br><br>
+          The technical and production side — audio, video, streaming, live events — runs under
+          <strong>First Floor Productions</strong>, separately from this.
         </p>
       </div>
       <div class="reveal">
         <ul class="facts">
-          <li><b>Based</b><span>New York, NY</span></li>
-          <li><b>Roles</b><span>Artist · Producer · Mix Engineer · A1 / A2</span></li>
-          <li><b>Formats</b><span>Stereo · Dolby Atmos immersive</span></li>
-          <li><b>Company</b><span>First Floor Productions</span></li>
+          <li><b>Based</b><span>New York, NY — raised in Miami, FL</span></li>
+          <li><b>Does</b><span>Rapping · Writing · Production · Arrangement · Recording · Comedy</span></li>
+          <li><b>Series</b><span>The War on Bullshit · TeknowTV</span></li>
           <li><b>Studios</b><span>Dope Vocals (own room) · Tha Carter Studios, Newark NJ · City Lights Recording, Farmingdale NJ</span></li>
-          <li><b>Booking</b><span>Open — sessions, mixes, live dates</span></li>
+          <li><b>Also runs</b><span>First Floor Productions — the production company</span></li>
+          <li><b>Booking</b><span>Open — features, sessions, shows</span></li>
         </ul>
       </div>
     </div>
@@ -406,7 +437,7 @@ footer a:hover{color:var(--accent)}
     <div class="sec-head reveal">
       <p class="eyebrow" style="justify-content:center">Booking</p>
       <h2>Let's get it on the calendar.</h2>
-      <p>Sessions, mixes, masters, live dates, or artist development. Tell me what you're making and when you need it.</p>
+      <p>Features, verses, studio time, shows, or something you want me on camera for. Tell me what you're making and when you need it.</p>
     </div>
     <div class="cta reveal">
       <a class="btn btn-primary" href="mailto:teknowmusic@gmail.com?subject=Booking%20inquiry%20%E2%80%94%20Tek%20Knowledge">Email me</a>
