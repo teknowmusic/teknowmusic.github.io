@@ -141,6 +141,19 @@ header{
   .stats{display:grid;grid-template-columns:1fr 1fr;gap:26px 20px;margin-top:44px}
 }
 
+/* latest episode, top of page: "link in bio" lands here */
+.latest{display:block;max-width:760px;margin-top:48px;text-decoration:none}
+.latest .vid{display:block;margin:16px 0}
+.latest .vid img{display:block;width:100%;height:100%;object-fit:cover}
+.latest .play{
+  position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);
+  width:72px;height:72px;border-radius:50%;display:grid;place-items:center;
+  background:var(--accent);color:#06070C;
+}
+.latest:hover .vid{border-color:var(--line-hi)}
+.latest .vid-cap{margin:0}
+.latest .vid-cap u{margin-left:auto;color:var(--accent)}
+
 /* ---------- SECTIONS ---------- */
 section{padding:92px 0;position:relative}
 section + section{border-top:1px solid var(--line)}
@@ -306,6 +319,17 @@ footer a:hover{color:var(--accent)}
       </a>
       <a class="btn btn-ghost" href="#booking">Book / Hire</a>
     </div>
+
+    <!-- LATEST EPISODE: to swap, change the video ID (twice) and the title.
+         It is a linked thumbnail, not an embed, because YouTube blocks age-restricted videos from playing on other sites. -->
+    <a class="latest" id="latest" href="https://www.youtube.com/watch?v=4_taxQZbK_8" target="_blank" rel="noopener">
+      <span class="eyebrow">New episode · The War on Bullshit</span>
+      <span class="vid">
+        <img src="https://i.ytimg.com/vi/4_taxQZbK_8/maxresdefault.jpg" alt="" width="1280" height="720">
+        <span class="play" aria-hidden="true"><svg width="30" height="30" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></span>
+      </span>
+      <span class="vid-cap"><span>Leave The Sharks Alone!</span><u>Watch on YouTube</u></span>
+    </a>
 
     <div class="stats">
       <div class="stat"><b>1,500+</b><span>SoundCloud followers</span></div>
